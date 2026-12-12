@@ -5,6 +5,7 @@ body {
   margin: 40px auto;              /* spazio in alto e pagina al centro */
   padding: 0 16px;                /* spazio ai lati, utile sul telefono */
   line-height: 1.5;               /* spazio tra le righe */
+  background-color: lightblue;
 }
 
 /* Colore blu per il pulsante Ciao */
