@@ -1,3 +1,8 @@
 // Questo file contiene il comportamento della pagina.
-// Il messaggio si vede nella console del browser (F12 → Console).
-console.log('La pagina è pronta.');
+const ciaoButton = document.querySelector('#ciao-button');
+const ciaoMessaggio = document.querySelector('#ciao-messaggio');
+
+// Mostra il messaggio quando si clicca il pulsante.
+ciaoButton.addEventListener('click', function () {
+  ciaoMessaggio.textContent = 'Ciao!';
+});
